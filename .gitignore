@@ -1,0 +1,17 @@
+# Python virtual environment
+Skill/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and API keys
+.env
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
