@@ -1,0 +1,18 @@
+
+# Ignore virtual environment folders
+/Include/
+/Lib/
+/Scripts/
+/share/
+/pyvenv.cfg
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore secrets
+.env
+*.env
+
+# Ignore logs
+*.log

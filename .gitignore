@@ -1,5 +1,8 @@
 # Python virtual environment
-Skill/
+Skill/Include/
+Skill/Lib/
+Skill/Scripts/
+Skill/share/
 venv/
 .venv/
 
@@ -9,6 +12,7 @@ __pycache__/
 
 # Secrets and API keys
 .env
+*.env
 
 # VS Code settings
 .vscode/

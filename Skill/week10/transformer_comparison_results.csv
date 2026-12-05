@@ -1,0 +1,8 @@
+Task,BERT Output,GPT-2 Output,FLAN-T5 Output,BERT Time (s),GPT-2 Time (s),FLAN-T5 Time (s)
+Factual completion,"paris, lille, lyon","The capital of France is the capital of the French Republic, and the capital of the French Republic is the capital of the French Republic.
+
+The French Republic is the capital of the French Republic.",Paris,0.6313,5.1134,0.5208
+Question answering,"language, database, function",Python is a programming language. Python is a programming language that is designed to be used in a variety of different environments. It is a programming language that is designed to be used in a variety of different environments. It is,programming language,0.1565,3.38,0.6023
+Text generation,"possible, important, fundamental",Artificial intelligence is a new field of research that has been in the works for a while now. It is a field that has been in the works for a while now. It is a field,a new way of thinking about things.,0.1307,3.5292,1.6672
+Sentiment understanding,"good, over, great",The movie was excellent and enjoyable. The sentiment of this review is that the movie is a bit too much for me. I'm not sure if it's because I'm a fan of the movie or because I'm a fan of the movie,positive,0.119,3.5629,0.443
+Summarisation,"branch, field, form","Machine learning is a branch of artificial intelligence. It enables computers to learn from data. It is used in healthcare and education. Summary: The goal of this paper is to show that the use of machine learning in the medical field is not only a good idea, but also a good idea for the future. The",Machine learning is a branch of computer science.,0.1331,3.6283,1.5668
